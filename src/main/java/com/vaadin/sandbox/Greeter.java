@@ -6,6 +6,6 @@ public class Greeter {
         if (name == null || name.strip().isEmpty() || name.contains("<") || name.length() > 100) {
             throw new IllegalArgumentException("name is required");
         }
-        return "Hello, " + name + "!";
+        return "Hello, " + name.strip() + "!";
     }
 }
